@@ -96,6 +96,7 @@ button{font:inherit;color:inherit;cursor:pointer;background:none;border:0;paddin
 .hero-note{margin-top:18px;font-size:14.5px;color:var(--ink2);padding-left:14px;border-left:2px solid var(--gold)}
 .js .hero-txt>*{opacity:0;transform:translateY(18px);transition:opacity var(--t3) var(--ease),transform var(--t3) var(--ease)}
 .js .is-ready .hero-txt>*{opacity:1;transform:none}
+.js .hero-txt>h1,.js .hero-txt>.lead{opacity:1}
 .is-ready .hero-txt>*:nth-child(2){transition-delay:.08s}.is-ready .hero-txt>*:nth-child(3){transition-delay:.16s}.is-ready .hero-txt>*:nth-child(4){transition-delay:.24s}.is-ready .hero-txt>*:nth-child(5){transition-delay:.32s}
 
 .stage{position:relative;display:grid;grid-template-columns:minmax(0,.66fr) clamp(36px,4.4vw,72px) minmax(0,1fr);align-items:center}
