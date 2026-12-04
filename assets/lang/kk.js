@@ -1,4 +1,5 @@
 window.SITE_KK={
+"credit.artsign":"Сайтты әзірлеген компания",
 "seo.title":"Шымкенттегі электр монтаждау жұмыстары - Volt company",
 "nav.uslugi":"Қызметтер","nav.shchity":"Қалқандар мен трассалар","nav.org":"Ұйымдарға","nav.rez":"Нәтиже","nav.usl":"Шарттар","nav.kont":"Байланыс",
 "cta.zamer":"Өлшеуге шақыру","cta.wa":"WhatsApp арқылы жазу","cta.obj":"Объектіні талқылау","cta.call":"Қоңырау шалу",
