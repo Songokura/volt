@@ -271,6 +271,15 @@ function initSmooth(){
   }
 }
 
+/* ---------- конверсии Google Ads ---------- */
+var AW='AW-18619872310/',CONV={tel:AW+'5iwECNfqgscdELbo0q5F',contact:AW+'LO63CJr0_cYdELbo0q5F',form:AW+'jB0iCK70gscdELbo0q5F'};
+function conv(k){if(typeof window.gtag==='function')window.gtag('event','conversion',{'send_to':CONV[k],'value':1.0,'currency':'USD'})}
+document.addEventListener('click',function(e){
+  var a=e.target.closest&&e.target.closest('a[href^="tel:"],a[href*="wa.me/"],a[href*="instagram.com"],a[href^="mailto:"]');
+  if(!a)return;
+  conv(a.getAttribute('href').indexOf('tel:')===0?'tel':'contact');
+});
+
 /* ---------- форма ---------- */
 function initForm(){
   var f=$('#form');if(!f)return;
@@ -283,6 +292,7 @@ function initForm(){
     if(!ok){(f.querySelector('.err input')||name).focus();return}
     var obj=f.querySelector('input[name=object]:checked'),c=f.elements.comment.value.trim();
     var txt=plain('wa.form')+'\n'+plain('wa.f.name')+': '+name.value.trim()+'\n'+plain('wa.f.phone')+': '+phone.value.trim()+'\n'+plain('wa.f.obj')+': '+(obj?obj.value:'')+(c?'\n'+plain('wa.f.comm')+': '+c:'');
+    conv('form');
     window.open('https://wa.me/'+PHONE+'?text='+encodeURIComponent(txt),'_blank','noopener');
     $('#formOk').hidden=false;
   });
