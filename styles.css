@@ -19,6 +19,7 @@ button{font:inherit;color:inherit;cursor:pointer;background:none;border:0;paddin
 .wrap{width:100%;max-width:1480px;margin-inline:auto;padding-inline:24px}
 .mono{font:500 12px/1.4 var(--f-m);letter-spacing:.06em;text-transform:uppercase}
 .display{font-family:var(--f-d);font-weight:700;text-transform:uppercase;letter-spacing:-.005em;line-height:1}
+.keep-case{text-transform:none}
 .ic{width:20px;height:20px;flex:none}
 
 /* кнопки */
